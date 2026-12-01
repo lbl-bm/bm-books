@@ -7,7 +7,7 @@ import type {
 import { LinkPreset } from './types/config'
 
 export const siteConfig: SiteConfig = {
-  title: 'LBL',
+  title: 'Byron',
   subtitle: '个人博客',
   lang: 'zh_CN',         // 'en', 'zh_CN', 'zh_TW', 'ja', 'ko', 'es', 'th' 语言选项
   themeColor: {
@@ -51,15 +51,10 @@ export const navBarConfig: NavBarConfig = {
 }
 
 export const profileConfig: ProfileConfig = {
-  avatar: 'assets/images/avatar.jpg',  // 相对于 /src 目录的路径。如果以 '/' 开头，则相对于 /public 目录
-  name: 'LBL',
+  avatar: 'assets/images/byron-cover.webp',  // 相对于 /src 目录的路径。如果以 '/' 开头，则相对于 /public 目录
+  name: 'Byron',
   bio: 'To show what I can do.',
   links: [
-    {
-      name: 'Steam',
-      icon: 'fa6-brands:steam',
-      url: 'https://steamcommunity.com/profiles/76561199083380305/',
-    },
     {
       name: 'GitHub',
       icon: 'fa6-brands:github',

@@ -30,10 +30,12 @@ jobs:
         run: pnpm check
       - name: Build and verify public output
         run: pnpm build && pnpm verify:build
+      - name: Prepare links to the unified site
+        run: node scripts/migration-pages.mjs
       - uses: actions/upload-pages-artifact@v4
         if: github.event_name != 'pull_request'
         with:
-          path: dist
+          path: migration-pages
 
   deploy:
     if: github.event_name != 'pull_request'

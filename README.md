@@ -1,4 +1,6 @@
-# LBL 的个人博客
+# Byron 的旧博客
+
+博客已迁入 [Byron 的作品集](https://lbl-bm.github.io/lbl-bm/blog/)。旧网址会跳转至新站，下文保留旧项目的本地运行说明。
 
 基于 [Fuwari](https://github.com/saicaca/fuwari) 的 Astro 静态博客。保留原有主题，使用 Markdown 写作、Pagefind 全文搜索和 GitHub Pages 静态部署，不需要常驻服务器。
 
